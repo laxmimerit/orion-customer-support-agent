@@ -2,7 +2,7 @@
 
 Course repository for rebuilding Orion's customer support application with Claude Code.
 
-The repository is **private during preparation**. The creator intends to make both branches public when the course is published. No visibility change is authorised before that release.
+The repository is public: anyone can clone the legacy app and the course branches.
 
 ## Branches
 
@@ -22,8 +22,8 @@ Follow that branch's README to restore your personal legacy database and run the
 For the replacement, use a separate workspace on `main`:
 
 ```sh
-git clone --branch main --single-branch https://github.com/laxmimerit/orion-customer-support-agent.git orion-course
-cd orion-course
+git clone --branch main --single-branch https://github.com/laxmimerit/orion-customer-support-agent.git orion-customer-support-agent
+cd orion-customer-support-agent
 git switch -c section-8
 ```
 

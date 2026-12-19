@@ -5,7 +5,7 @@ This is the `orion-legacy` branch: the inherited support application and data us
 Repository: https://github.com/laxmimerit/orion-customer-support-agent
 Hosted legacy reference: https://orion-legacy.vercel.app
 
-The repository is private during preparation. Both `main` and `orion-legacy` are intended to become public when the creator publishes the course. No visibility change is made before that release.
+The repository is public: anyone can clone the legacy app and the course branches.
 
 ## Copy the inherited environment
 
@@ -55,7 +55,7 @@ Reset drops/restores known baseline tables in that selected database. It refuses
 Use a second folder for `main`:
 
 ```sh
-git clone --branch main --single-branch https://github.com/laxmimerit/orion-customer-support-agent.git orion-course
+git clone --branch main --single-branch https://github.com/laxmimerit/orion-customer-support-agent.git orion-customer-support-agent
 ```
 
 Create the replacement's configuration, backend, frontend, SQL reports, model tools and communication features during the course. The migration creates and connects a separate PostgreSQL-compatible target before transferring/reconciling records. The original source stays available for comparison and rollback.

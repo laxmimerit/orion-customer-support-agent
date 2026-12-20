@@ -9,7 +9,7 @@ The repository is public: anyone can clone the legacy app and the course branche
 | Branch | Purpose |
 | --- | --- |
 | `orion-legacy` | Existing Flask/Jinja2 application, MySQL-compatible data and legacy-environment setup. Copy this first to prepare the inherited system. |
-| `main` | Replacement built from scratch during the course. It currently contains documentation and ignore rules only. |
+| `main` | The finished replacement, built from scratch during the course. Its starting point is the `course-start` tag (documentation and ignore rules only). |
 
 Start with the legacy branch in its own folder:
 
@@ -19,15 +19,15 @@ git clone --branch orion-legacy --single-branch https://github.com/laxmimerit/or
 
 Follow that branch's README to restore your personal legacy database and run the inherited app. Keep private configuration and credentials out of Git. The hosted reference is https://orion-legacy.vercel.app.
 
-For the replacement, use a separate workspace on `main`:
+For the replacement, use a separate workspace that starts from the `course-start` tag (cloning `main` would give you the finished code):
 
 ```sh
-git clone --branch main --single-branch https://github.com/laxmimerit/orion-customer-support-agent.git orion-customer-support-agent
+git clone --branch course-start https://github.com/laxmimerit/orion-customer-support-agent.git orion-customer-support-agent
 cd orion-customer-support-agent
 git switch -c section-8
 ```
 
-Each section of the course is built on its own branch (`section-8`, `section-9`, …), carrying in your investigation notes and reviewed requirements/design. A section's branch reaches `main` through a pull request once its checks pass, and `main` is what gets deployed. `course-start` marks the documentation-only starting point. Do not copy the legacy application into `main` as the replacement scaffold.
+Each section of the course is built on its own branch (`section-8`, `section-9`, …), carrying in your investigation notes and reviewed requirements/design. A section's branch reaches `main` through a pull request once its checks pass, and `main` is what gets deployed. `course-start` marks the documentation-only starting point; `main` holds the finished build. Do not copy the legacy application into `main` as the replacement scaffold.
 
 The course covers a new FastAPI backend, Next.js frontend, checked SQL analysis, a deliberate MySQL-to-PostgreSQL-compatible migration, evaluated retrieval and a reviewed email/communication workspace.
 
